@@ -167,6 +167,72 @@ ARTICLES = [
     "Biodiversity loss",
     "Climate change",
     "Endangered species",
+
+    # --- Agriculture fundamentals ---
+    "Agriculture",
+    "Sustainable agriculture",
+    "Organic farming",
+    "Precision agriculture",
+    "Agroforestry",
+    "Crop rotation",
+    "Intercropping",
+    "Greenhouse",
+    "Irrigation",
+    "Drip irrigation",
+    "Soil fertility",
+    "Fertilizer",
+    "Nitrogen fixation",
+    "Compost",
+    "Green Revolution",
+    "Food security",
+
+    # --- Major crop plants ---
+    "Wheat",
+    "Rice",
+    "Maize",
+    "Potato",
+    "Soybean",
+    "Sugarcane",
+    "Cotton",
+    "Tomato",
+    "Cassava",
+    "Barley",
+    "Sorghum",
+    "Sunflower",
+
+    # --- Plant diseases ---
+    "Plant pathology",
+    "Plant disease resistance",
+    "Blight",
+    "Powdery mildew",
+    "Root rot",
+    "Pucciniales",
+    "Bacterial wilt",
+    "Mosaic virus",
+    "Downy mildew",
+
+    # --- Crop pests ---
+    "Aphid",
+    "Locust",
+    "Whitefly",
+    "Spider mite",
+    "Thrips",
+    "Nematode",
+    "Pest (organism)",
+
+    # --- Plant breeding and biotechnology ---
+    "Plant breeding",
+    "Hybrid (biology)",
+    "Genetically modified organism",
+    "Seed bank",
+    "Vegetative reproduction",
+
+    # --- Water and climate stress ---
+    "Drought",
+    "Soil salinity",
+    "Flood",
+    "Abiotic stress",
+    "Water-use efficiency",
 ]
 
 # ---------------------------------------------------------------------------
