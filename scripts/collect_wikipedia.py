@@ -363,7 +363,7 @@ ARTICLES = [
     "Micropropagation",
 
     # --- Plant biotechnology ---
-    "Plant biotechnology",
+    "Agricultural biotechnology",
     "CRISPR",
     "Transgenic plants",
     "Genetic engineering",
@@ -404,7 +404,7 @@ ARTICLES = [
     "Ashwagandha",
     "Neem",
     "Ginseng",
-    "Garlic#Health effects",
+    "Phytomedicine",
     "Licorice",
     "Calendula",
     "Elderberry",

@@ -1,7 +1,27 @@
+# Virtual environment
 .venv/
+
+# Model weights and checkpoints (too large for git)
 models/
 
 # Ignore data files but track directory structure
 data/**
 !data/**/
 !data/**/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
