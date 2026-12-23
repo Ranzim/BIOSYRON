@@ -335,6 +335,169 @@ ARTICLES = [
     "Pruning",
     "Plant propagation",
     "Cold frame",
+
+    # -----------------------------------------------------------------------
+    # PLANT HYBRIDIZATION AND NEW PLANT CREATION
+    # -----------------------------------------------------------------------
+
+    # --- Genetics and breeding ---
+    "Plant genetics",
+    "Hybridization (biology)",
+    "F1 hybrid",
+    "Polyploidy",
+    "Allopolyploidy",
+    "Mutation breeding",
+    "Marker-assisted selection",
+    "Quantitative genetics",
+    "Phenotype",
+    "Genotype",
+
+    # --- Grafting and fusion ---
+    "Grafting",
+    "Graft chimera",
+    "Rootstock",
+    "Budding",
+    "Plant tissue culture",
+    "Protoplast fusion",
+    "Protoplast",
+    "Micropropagation",
+
+    # --- Plant biotechnology ---
+    "Plant biotechnology",
+    "CRISPR",
+    "Transgenic plants",
+    "Genetic engineering",
+    "Gene editing",
+    "Somaclonal variation",
+    "Synthetic biology",
+    "Bioprospecting",
+
+    # -----------------------------------------------------------------------
+    # MEDICINAL PLANTS AND HUMAN HEALTH
+    # -----------------------------------------------------------------------
+
+    # --- Foundations ---
+    "Medicinal plants",
+    "Herbalism",
+    "Phytotherapy",
+    "Ethnobotany",
+    "Pharmacognosy",
+    "Traditional medicine",
+    "Ayurveda",
+    "Traditional Chinese medicine",
+    "Folk medicine",
+
+    # --- Specific medicinal plants ---
+    "Aloe vera",
+    "Turmeric",
+    "Ginger",
+    "Lavender",
+    "Chamomile",
+    "Echinacea",
+    "Valerian (herb)",
+    "St John's wort",
+    "Peppermint",
+    "Rosemary",
+    "Thyme",
+    "Sage",
+    "Moringa oleifera",
+    "Ashwagandha",
+    "Neem",
+    "Ginseng",
+    "Garlic#Health effects",
+    "Licorice",
+    "Calendula",
+    "Elderberry",
+
+    # --- Plant compounds ---
+    "Phytochemistry",
+    "Alkaloid",
+    "Flavonoid",
+    "Terpene",
+    "Essential oil",
+    "Polyphenol",
+    "Antioxidant",
+    "Glucosinolate",
+    "Saponin",
+    "Tannin",
+    "Carotenoid",
+    "Phytoestrogen",
+    "Resveratrol",
+    "Curcumin",
+    "Plant secondary metabolism",
+
+    # --- Drug discovery from plants ---
+    "Aspirin",
+    "Quinine",
+    "Morphine",
+    "Paclitaxel",
+    "Artemisinin",
+    "Atropine",
+    "Caffeine",
+    "Colchicine",
+    "Vincristine",
+
+    # -----------------------------------------------------------------------
+    # FRUIT PLANTS
+    # -----------------------------------------------------------------------
+
+    "Apple",
+    "Citrus",
+    "Strawberry",
+    "Grape",
+    "Banana",
+    "Mango",
+    "Avocado",
+    "Blueberry",
+    "Tomato",
+    "Watermelon",
+    "Peach",
+    "Cherry",
+    "Lemon",
+    "Orange (fruit)",
+    "Pineapple",
+
+    # -----------------------------------------------------------------------
+    # HERBS AND SPICES
+    # -----------------------------------------------------------------------
+
+    "Herb",
+    "Spice",
+    "Basil",
+    "Oregano",
+    "Coriander",
+    "Parsley",
+    "Dill",
+    "Fennel",
+    "Mint",
+    "Lemon balm",
+    "Hyssop",
+    "Borage",
+
+    # -----------------------------------------------------------------------
+    # FUNCTIONAL FOOD AND NUTRITION
+    # -----------------------------------------------------------------------
+
+    "Functional food",
+    "Nutraceutical",
+    "Phytonutrient",
+    "Dietary supplement",
+    "Superfood",
+    "Plant-based diet",
+    "Vegetarianism",
+
+    # -----------------------------------------------------------------------
+    # PLANT CONSERVATION AND DIVERSITY
+    # -----------------------------------------------------------------------
+
+    "Wild plant",
+    "Heirloom plant",
+    "Landrace",
+    "Crop diversity",
+    "Agrobiodiversity",
+    "Ex situ conservation",
+    "In situ conservation",
+    "Extinction",
 ]
 
 # ---------------------------------------------------------------------------
