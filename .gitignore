@@ -1,3 +1,7 @@
 .venv/
-data/
 models/
+
+# Ignore data files but track directory structure
+data/**
+!data/**/
+!data/**/.gitkeep
