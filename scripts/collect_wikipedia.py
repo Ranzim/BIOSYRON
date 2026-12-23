@@ -233,6 +233,108 @@ ARTICLES = [
     "Flood",
     "Abiotic stress",
     "Water-use efficiency",
+
+    # -----------------------------------------------------------------------
+    # VEGETABLE FOCUS — essential data for a vegetable growing AI
+    # -----------------------------------------------------------------------
+
+    # --- Common vegetables ---
+    "Vegetable",
+    "Carrot",
+    "Onion",
+    "Garlic",
+    "Lettuce",
+    "Spinach",
+    "Cabbage",
+    "Broccoli",
+    "Cauliflower",
+    "Kale",
+    "Green bean",
+    "Pea",
+    "Cucumber",
+    "Zucchini",
+    "Eggplant",
+    "Bell pepper",
+    "Chili pepper",
+    "Radish",
+    "Beetroot",
+    "Celery",
+    "Leek",
+    "Sweet potato",
+    "Pumpkin",
+    "Turnip",
+    "Asparagus",
+
+    # --- Weather and growing conditions ---
+    "Hardiness zone",
+    "Growing season",
+    "Frost",
+    "Growing degree day",
+    "Microclimate",
+    "Vernalization",
+    "Soil temperature",
+    "Relative humidity",
+    "Sunlight",
+
+    # --- Soil chemistry and amendments ---
+    "Soil pH",
+    "Potassium in biology",
+    "Phosphorus",
+    "Nitrogen",
+    "Calcium in biology",
+    "Magnesium in biology",
+    "Raised-bed gardening",
+    "Mulch",
+    "Peat",
+    "Perlite",
+    "Vermiculite",
+    "Biochar",
+
+    # --- Vegetable diseases ---
+    "Phytophthora infestans",
+    "Fusarium wilt",
+    "Verticillium wilt",
+    "Clubroot",
+    "Anthracnose",
+    "Damping off",
+    "Botrytis cinerea",
+    "Alternaria",
+    "Cercospora",
+    "Septoria",
+
+    # --- Pest control and remedies ---
+    "Integrated pest management",
+    "Biological pest control",
+    "Companion planting",
+    "Neem oil",
+    "Pyrethrin",
+    "Diatomaceous earth",
+    "Slug",
+    "Cutworm",
+    "Flea beetle",
+    "Cabbage looper",
+    "Fungus gnat",
+
+    # --- Chemicals and treatments ---
+    "Fungicide",
+    "Herbicide",
+    "Insecticide",
+    "Bordeaux mixture",
+    "Copper fungicide",
+    "Organic pesticide",
+    "Pesticide resistance",
+
+    # --- Growing techniques ---
+    "Vegetable garden",
+    "Container garden",
+    "Hydroponics",
+    "Aquaponics",
+    "Succession planting",
+    "Crop yield",
+    "Thinning",
+    "Pruning",
+    "Plant propagation",
+    "Cold frame",
 ]
 
 # ---------------------------------------------------------------------------
